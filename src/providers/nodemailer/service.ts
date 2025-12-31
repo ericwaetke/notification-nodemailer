@@ -82,6 +82,7 @@ export class NodemailerNotificationProviderService extends AbstractNotificationP
 					attachment.content_type === 'text/html'
 						? 'quoted-printable'
 						: 'base64',
+				encoding: 'base64',
 			}))
 		}
 
