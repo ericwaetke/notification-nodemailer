@@ -37,7 +37,7 @@
 		"format": "prettier --write .",
 		"format:check": "prettier --check .",
 		"typecheck": "tsc --noEmit",
-		"prepare": "husky"
+		"prepare": "husky && medusa plugin:build"
 	},
 	"devDependencies": {
 		"@changesets/cli": "^2.29.5",
